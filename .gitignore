@@ -1,0 +1,15 @@
+# 构建产物（Qt 会自动重新生成，不必上传）
+build/
+debug/
+release/
+*.o
+*.obj
+*.exe
+*.dll
+
+# Qt Creator 本机配置
+.qtcreator/
+*.pro.user
+*.pro.user.*
+*.autosave
+*.bak_*
